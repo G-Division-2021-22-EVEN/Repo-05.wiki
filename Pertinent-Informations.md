@@ -8,13 +8,13 @@ The decoration industry is looking for some innovative electronic flower
 
 ***
 
-**Name:** Darshan Garagatti **Roll No.**718 **Team:** 05
+**Name:** Darshan Garagatti ** Roll No.**718 **Team:** 05
 
-**Name:** Shreya Illur**Roll No.** 765 **Team:** 05
+**Name:** Shreya Illur ** Roll No.** 765 **Team:** 05
 
-**Name:**Saisamarth udikeri **Roll No.** 702 **Team:** 05
+**Name:** Saisamarth udikeri ** Roll No.** 702 **Team:** 05
 
-**Name:** Namrata Kanamadi **Roll No.** 712**Team:** 05
+**Name:** Namrata Kanamadi ** Roll No. ** 712**Team:** 05
 
 
 
