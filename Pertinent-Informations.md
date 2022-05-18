@@ -79,15 +79,28 @@ The stepper motor rotor is a permanent magnet, when the current flows through th
 
 2.SERVO MOTOR-
 
+
+![ac-servo-motor](https://user-images.githubusercontent.com/104896293/169027883-7555b451-f567-4db7-8813-072e262796b8.jpg)
+
+
+
+
 In robotics, we use servo motors to actuate movements. They are used in conveyor belts and robotic arms for various applications like packaging etc.It is used to control the angular and linear speed and position. The Pulse Width Modulation (PWM) signal controls the position of the servo motor. The servo motor receives the PWM signal from a microcontroller like the one present in the Arduino board. Servo motors are high-speed motors however they have the drawback of having the high cost and not precisely control the rotation.
 
 3. BRUSHED DC MOTOR-
+
+
+![brush dc motor](https://user-images.githubusercontent.com/104896293/169027946-5bc1343a-6912-4a1b-a654-7ecaa71d6258.jpg)
+
 
 The Brushed DC motors use DC power to adjust the voltage and current level to move. A coil generates a magnetic field around the armature. Basically, the opposing polarity and attraction of rotor and stator cause rotation. The permanent magnet DC motors use brushes to acquire the voltage and current for the rotating armature. Actually the brush conducts the current from the source to the armature. However, they have the drawback of having low speed and poor heat dissipation.
 
 Specifically, the mobile robots use the brushed DC motors and typically use the battery source to power the motor. Robotic cars also us the brushed DC motor in order to move the wheel.
 
 4. BRUSHLESS DC MOTOR-
+
+![brushless-dc-motor](https://user-images.githubusercontent.com/104896293/169027978-70666b86-1473-4cfa-97f7-c775f7a2a585.jpg)
+
 
 Although, the brushless DC motor also works on the same principle as the brushed DC motor. However, both have a different construction. In the case of brushless DC motors, the permanent magnets rotate around a fixed armature causing the change in polarity in the coil. As a result, the motor rotates.
 
@@ -96,6 +109,9 @@ Brushless DC motors don’t use carbon brushes. As a result, there is much lesse
 AS the brushless DC motors are smaller in size, they make a good choice in Drones and Multicopters. Since they require low maintenance, brushless motors are also used in space robots. The other applications of brushless DC motors are the [humanoid robots].
 
 5.AC INDUCTION MOTOR-
+
+![ac induction motor](https://user-images.githubusercontent.com/104896293/169028027-28ad772e-d9ed-4a07-aa8f-7d49501f2572.jpg)
+
 
 Basically, the AC induction motor is an asynchronous motor. They drive the electric current by electromagnetic induction from the magnetic field developed by the stator winding. The current, thus produced, generates the torque.
 
