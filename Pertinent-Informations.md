@@ -61,7 +61,12 @@ LED stands for light emitting diode. LED lighting products produce light up to 9
 
 The useful life of LED lighting products is defined differently than that of other light sources, such as incandescent or compact fluorescent lighting (CFL). LEDs typically do not “burn out” or fail. Instead, they experience ‘lumen depreciation’, wherein the brightness of the LED dims slowly over time. Unlike incandescent bulbs, LED “lifetime” is established on a prediction of when the light output decreases by 30 percent.
 
-LEDs are incorporated into bulbs and fixtures for general lighting applications. Small in size, LEDs provide unique design opportunities. Some LED light fixtures may have LEDs built in as a permanent light source. There are also hybrid approaches where a non-traditional “bulb” or replaceable light source format is used and specially designed for a unique fixture. LEDs offer a tremendous opportunity for innovation in lighting form factors and fit a wider breadth of applications than traditional lighting technologies
+LEDs are incorporated into bulbs and fixtures for general lighting applications. Small in size, LEDs provide unique design opportunities. Some LED light fixtures may have LEDs built in as a permanent light source. There are also hybrid approaches where a non-traditional “bulb” or replaceable light source format is used and specially designed for a unique fixture. LEDs offer a tremendous opportunity for innovation in lighting form factors and fit a wider breadth of applications than traditional lighting technologies.
+
+
+3. Types of motors-
+
+The most common types of motors used in robotics are the stepper motor, the servo motor, the brushed DC motor, the brushless DC motor, AC Induction Motors, and the AC synchronous motors.
 
 
 
