@@ -1,6 +1,6 @@
 ## NEED STATEMENT:
 
-The decoration industry is looking for some innovative electronic flower
+ELECTRONIC FLOWER
 
 ***
 
