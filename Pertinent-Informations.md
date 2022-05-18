@@ -4,22 +4,7 @@ The decoration industry is looking for some innovative electronic flower
 
 ***
 
-## PERTINENT INFORMATION 
-
-***
-
-**Name:** Darshan Garagatti ** Roll No. **718 ** Team:** 05
-
-**Name:** Shreya Illur ** Roll No. ** 765 ** Team:** 05
-
-**Name:** Saisamarth udikeri ** Roll No. ** 702 **Team:** 05
-
-**Name:** Namrata Kanamadi ** Roll No. ** 712 **Team:** 05
-
-
-
-## SOLUTIONS:
-
+## PERTINENT INFORMATION GATHERING
 IS.No.|Topic Reference Link]
 
 1. the explore of design and production of amazing animatronic flowers:https://youtu.be/A3wpNoZmb7Y
@@ -27,8 +12,6 @@ IS.No.|Topic Reference Link]
 3.Blue Bloom : 3D printed Mechanized flower: https://youtu.be/HCqdY5u-bic
 4.servo flower :
 5.https://www.youtube.com/watch?v=5KxzI7kZFfo&t=288s
-6.IR SENSOR
+6.https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFpYT1V4aUp3MERoNGFWTGpIWHd4SFhxSHZXQXxBQ3Jtc0trcWZwRWdobm91MnpaODcxWlo2Mm44bE1fdHI1b2lneC1yRG5NVTdpa1VpdmtYWEdCNFl4MEwtRE56SVNJckJ5cUwwZzlxZEN5LUNaWm14VGswcjdFVGpFbkNxUmNBREx0eTZUTElEaXZJejhrek10dw&q=https%3A%2F%2Fwww.keithnewsteadautomata.com%2F&v=qG7qTXxF7x8
+7.
 
-## FUNCTIONS:
-
-The device is built in such a way that when it sense it petals of the electronic flower must bloom , a music is played in bgm while glowing of the petals and led light is fixed to the flowers which will make it more beautiful to look for the motion of the flower we will rotate the flower in osscillatary motion at that time  bgm will be played.the petals will be made of brass and stem will rotate ,the leaves will be atttached to the steam for blooming process the gear type motor will be fixed so that it could do the work smoothly.
