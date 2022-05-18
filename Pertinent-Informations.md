@@ -77,6 +77,32 @@ The most common types of motors used in robotics are the stepper motor, the serv
 The stepper motor rotor is a permanent magnet, when the current flows through the stator winding, the stator winding to produce a vector magnetic field. The magnetic field drives the rotor to rotate by an angle so that the pair of magnetic fields of the rotor and the magnetic field direction of the stator are consistent. When the stator's vector magnetic field is rotated by an angle, the rotor also rotates with the magnetic field at an angle. Each time an electrical pulse is input, the motor rotates one degree further. The angular displacement it outputs is proportional to the number of pulses input and the speed is proportional to the pulse frequency. Change the order of winding power, the motor will reverse. Therefore, it can control the rotation of the stepping motor by controlling the number of pulses, the frequency and the electrical sequence of each phase winding of the motor.
 
 
+2.SERVO MOTOR-
+
+In robotics, we use servo motors to actuate movements. They are used in conveyor belts and robotic arms for various applications like packaging etc.It is used to control the angular and linear speed and position. The Pulse Width Modulation (PWM) signal controls the position of the servo motor. The servo motor receives the PWM signal from a microcontroller like the one present in the Arduino board. Servo motors are high-speed motors however they have the drawback of having the high cost and not precisely control the rotation.
+
+3. BRUSHED DC MOTOR-
+
+The Brushed DC motors use DC power to adjust the voltage and current level to move. A coil generates a magnetic field around the armature. Basically, the opposing polarity and attraction of rotor and stator cause rotation. The permanent magnet DC motors use brushes to acquire the voltage and current for the rotating armature. Actually the brush conducts the current from the source to the armature. However, they have the drawback of having low speed and poor heat dissipation.
+
+Specifically, the mobile robots use the brushed DC motors and typically use the battery source to power the motor. Robotic cars also us the brushed DC motor in order to move the wheel.
+
+4. BRUSHLESS DC MOTOR-
+
+Although, the brushless DC motor also works on the same principle as the brushed DC motor. However, both have a different construction. In the case of brushless DC motors, the permanent magnets rotate around a fixed armature causing the change in polarity in the coil. As a result, the motor rotates.
+
+Brushless DC motors don’t use carbon brushes. As a result, there is much lesser internal resistance and therefore the better heat dissipation. Moreover, the brushless DC motors require low maintenance, are less noisy, and smaller in size. However, they are more expensive than the brushed DC motors.
+
+AS the brushless DC motors are smaller in size, they make a good choice in Drones and Multicopters. Since they require low maintenance, brushless motors are also used in space robots. The other applications of brushless DC motors are the [humanoid robots].
+
+5.AC INDUCTION MOTOR-
+
+Basically, the AC induction motor is an asynchronous motor. They drive the electric current by electromagnetic induction from the magnetic field developed by the stator winding. The current, thus produced, generates the torque.
+
+The construction of the AC induction motor is simple and inexpensive. In fact, they are more reliable, smaller in size, and require low maintenance.
+
+In particular, the heavy load picking robots use AC Induction motors. Also, these motors also have applications in electrical vehicles and industrial robotics.
+
 
 
 
