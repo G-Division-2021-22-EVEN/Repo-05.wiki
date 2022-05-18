@@ -28,7 +28,7 @@ Similar to a flower, the robotic flower contains components such stems and leave
 
 As a smart home service robot, the flower robot has various intelligent functions, such as moving mechanism, sensing ability, and home appliance functions. Especially, the moving function is very important function among the various function. The moving function of flower robot consists of the blooming of flower, the swaying of the stem and the stirring of the leaves in the wind.  Using SMA actuator, we can design and fabricate the stem structure with 8 mm of diameter and 6-8 inches of length. 
 
-1.IR SENSOR-
+1.IR SENSOR electrical overview-
 
 ![image](https://user-images.githubusercontent.com/104889271/169020203-b0b9a740-edb2-441f-a6cc-82f2c603c65e.png)
 
@@ -39,6 +39,17 @@ These  are used to sense the ambient light in the room. LDR's are common, easy t
 
 *Sensor boards-
  It is made up with separate circuit board for the amplifier circuits which are used to condition signals from the the LDR sensors, the Microphone and the output to the buzzer.
+
+*Buzzer-
+A simple buzzer circuit will be connected so that our bot will also be able to make sounds.
+
+*Microphone-
+An electret microphone will be used to sense sound. For the microphone to work we will need to make use of an amplifier to generate a signal large enough to be recognized by the arduino.
+
+*IR receiver-
+The IR transmitting remote is used to transmit data to the receiver and works the same as the remotes for the aforementioned devices. It allows the rover to be controlled with an IR remote. The IR receiver used is a TSOP382 which is found in many common appliances/devices such as TV's,DVD players, sound systems, air conditioners etc.
+
+
 
 
 
