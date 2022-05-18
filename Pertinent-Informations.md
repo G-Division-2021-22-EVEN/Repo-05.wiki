@@ -28,6 +28,11 @@ Similar to a flower, the robotic flower contains components such stems and leave
 
 As a smart home service robot, the flower robot has various intelligent functions, such as moving mechanism, sensing ability, and home appliance functions. Especially, the moving function is very important function among the various function. The moving function of flower robot consists of the blooming of flower, the swaying of the stem and the stirring of the leaves in the wind.  Using SMA actuator, we can design and fabricate the stem structure with 8 mm of diameter and 6-8 inches of length. 
 
+2.IR SENSOR-
+
+![ir](https://user-images.githubusercontent.com/104889271/169019098-a4ba8458-c7a7-4e24-91b6-1db6a47684ef.jpg)
+
+
 
 
 
