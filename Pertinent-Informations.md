@@ -68,6 +68,14 @@ LEDs are incorporated into bulbs and fixtures for general lighting applications.
 
 The most common types of motors used in robotics are the stepper motor, the servo motor, the brushed DC motor, the brushless DC motor, AC Induction Motors, and the AC synchronous motors.
 
+1.STEPPER MOTOR-
+
+
+![stepper-motor](https://user-images.githubusercontent.com/104896293/169025696-adcfb41a-4c29-43b6-9f69-278a719c4d80.jpg)
+
+
+The stepper motor rotor is a permanent magnet, when the current flows through the stator winding, the stator winding to produce a vector magnetic field. The magnetic field drives the rotor to rotate by an angle so that the pair of magnetic fields of the rotor and the magnetic field direction of the stator are consistent. When the stator's vector magnetic field is rotated by an angle, the rotor also rotates with the magnetic field at an angle. Each time an electrical pulse is input, the motor rotates one degree further. The angular displacement it outputs is proportional to the number of pulses input and the speed is proportional to the pulse frequency. Change the order of winding power, the motor will reverse. Therefore, it can control the rotation of the stepping motor by controlling the number of pulses, the frequency and the electrical sequence of each phase winding of the motor.
+
 
 
 
