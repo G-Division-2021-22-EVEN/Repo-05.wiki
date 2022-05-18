@@ -30,12 +30,17 @@ As a smart home service robot, the flower robot has various intelligent function
 
 1.IR SENSOR-
 
-![ir](https://user-images.githubusercontent.com/104889271/169019098-a4ba8458-c7a7-4e24-91b6-1db6a47684ef.jpg) 
-
 ![image](https://user-images.githubusercontent.com/104889271/169020203-b0b9a740-edb2-441f-a6cc-82f2c603c65e.png)
 
 
-LDR's(Light dependent resistor) or photoresistors are used to sense the ambient light in the room. LDR's are common, easy to acquire components. Their effectiveness is dependent on the amount of lighting in a room. So for this project we will make use of a potentiometer and a Wheatstone bridge to ensure that we get the right sensitivity and stability in the sensor.
+*LDR's(Light dependent resistor) or photoresistors-
+
+These  are used to sense the ambient light in the room. LDR's are common, easy to acquire components. Their effectiveness is dependent on the amount of lighting in a room. So for this project we will make use of a potentiometer and a Wheatstone bridge to ensure that we get the right sensitivity and stability in the sensor.
+
+*Sensor boards-
+ It is made up with separate circuit board for the amplifier circuits which are used to condition signals from the the LDR sensors, the Microphone and the output to the buzzer.
+
+
 
 
 
