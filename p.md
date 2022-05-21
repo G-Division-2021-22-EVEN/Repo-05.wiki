@@ -19,7 +19,3 @@ it should be portable or fixed? | portable |  ✓ |   |  
 should model be automatic or manual? | semiautomatic | ✓  |   |  
 what should be the motion of the model? | rotation |   | ✓  |  
 what should be the diameter of stem? | 8mm |   |   |  ✓
-
-<!--EndFragment-->
-</body>
-</html>
