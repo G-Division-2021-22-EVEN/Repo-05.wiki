@@ -24,9 +24,9 @@
 |-----|-------------|------|------|------|------|
 |1.|Petals |Paper![] |Plastic![] |  Acrylic![]  |    |Cloth![]|
 |2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
-|4.|Music Play |Stereo ![]([|](| Speakers![]| Buzzer![]|Sponge balls![]
-|5.|System|Arduino mega![] Arduino uno![]  Arduino nano![] raspberry pie![]
-|6.|Sensor |IR sensor![] Touch sensor![]| Ultrasonic sensor![] electro Optical sensor![]|
+|4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
+|5.|System|Arduino mega![] |Arduino uno![]|  Arduino nano![] |raspberry pie![]
+|6.|Sensor |IR sensor![]| Touch sensor![]| Ultrasonic sensor![] |electro Optical sensor![]|
 
 |8.|materials to build|cardboard![]([https://www.ubuy.co.in/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvODFaZkJsZzlUK0wuX0FDX1NMMTUwMF8uanBn.jpg)|aluminium![](https://inoxsteelindia.net/wp-content/uploads/2021/05/6082-T6-Aluminium-Sheet.jpg)|glass![](https://www.agc.com/en/products/flat_glass/category/__icsFiles/afieldfile/2017/05/17/product_flatglass08_1.jpg)|polycarbonate![](https://danpal.com/wp-content/uploads/2018/06/polycarbonate-sheets.jpg)|](https://www.ubuy.co.in/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvODFaZkJsZzlUK0wuX0FDX1NMMTUwMF8uanBn.jpg)%7Caluminium![](https://inoxsteelindia.net/wp-content/uploads/2021/05/6082-T6-Aluminium-Sheet.jpg)%7Cglass![](https://www.agc.com/en/products/flat_glass/category/__icsFiles/afieldfile/2017/05/17/product_flatglass08_1.jpg)%7Cpolycarbonate![](https://danpal.com/wp-content/uploads/2018/06/polycarbonate-sheets.jpg)%7C)
 
