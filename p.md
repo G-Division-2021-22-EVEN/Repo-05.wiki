@@ -2,8 +2,8 @@ TEAM 5-ELECTONIC FLOWER |   |   |   |  
 -- | -- | -- | -- | --
   | PROBLEM DEFINITION: |   |   |  
 Question | Answers | Objective | Function | Constraint
-is model simple or complex? | simple | o  |   |  
-what is the weight of the model? | 500-800 gram |   |   |  
+is model simple or complex? | simple | ✓  |   |  
+what is the weight of the model? | 500-800 gram |   |   |  ✓
 what is the budget for this project? | 2000 |   |   |  
 what is the warranty of model? | 3 years |   |   |  
 how many flowers are needed ? | 3-4 |   |   |  
