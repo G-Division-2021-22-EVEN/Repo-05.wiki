@@ -14,7 +14,7 @@
 
 
 ## 4.2 Function tree
-![1653157680711](https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
+(https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
 
 ![](https://github.com/P-Odd-2022/Repo-4/blob/main/Screenshot_20220124-102404_Drive.png)
 
@@ -37,18 +37,5 @@
 
 ## 4.4 Concepts Genrated
 
-### Concept1
-![](https://github.c
-***
-om/P-Odd-2022/Repo-4/blob/main/Concept%20drawings/Concept1.jpg)
+![1653157680711](https://user-images.githubusercontent.com/104968649/169664932-473ac4f2-8679-42b3-8e6b-2f3548fb467c.jpg)
 
-### Concept 2
-![](https://github.com/P-Odd-2022/Repo-4/blob/main/1642572648784.jpg)
-
-## Concept 3![](https://github.com/P-Odd-2022/Repo-4/blob/69181fc4e1c7a0783ecc520b88b50b3109746d43/16426058781597084486579654142222.jpg)
-
-### Concept 4
-![](https://github.com/P-Odd-2022/Repo-4/blob/main/wiki_images/51c9bbe4-4591-415d-841d-b339701b5c58.jpg)
-
-### Concept 5
-![](https://github.com/P-Odd-2022/Repo-4/blob/main/IMG_20220131_065022.jpg)
