@@ -16,13 +16,11 @@
 ## 4.2 Function tree
 (https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
 
-![](https://github.com/P-Odd-2022/Repo-4/blob/main/Screenshot_20220124-102404_Drive.png)
-
 
 ## 4.3 Morphological Chart
 |SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|-------------|------|------|------|------|
-|1.|Petals |Paper![] |Plastic![] |  Acrylic![]  |    |Cloth![]|
+|1.|Paper![] |Plastic![] |  Acrylic![]  |  Cloth![]|
 |2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 |4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
 |5.|System|Arduino mega![] |Arduino uno![]|  Arduino nano![] |raspberry pie![]
