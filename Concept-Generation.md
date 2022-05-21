@@ -13,9 +13,9 @@
 ## 4.3 Morphological Chart
 |SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|-------------|------|------|------|------|
-|1.|Paper![]
+|1.|Paper![]|
 ![1653166650084](https://user-images.githubusercontent.com/104968649/169668796-b069e2ff-5406-496e-84d9-775e4f84ccdf.jpg)
- https://pin.it/2ZuJylQ.jpg|Plastic![] |  Acrylic![] 
+ https://pin.it/2ZuJylQ.jpg Plastic![] |  Acrylic![] 
 ![1653166650109](https://user-images.githubusercontent.com/104968649/169668857-c36b5dcf-2f4c-470f-88e4-f3ee29fad9d5.jpg)
  |  Cloth![]|
 |2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] 
