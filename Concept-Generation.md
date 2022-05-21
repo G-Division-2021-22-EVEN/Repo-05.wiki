@@ -15,7 +15,6 @@
 |-----|-------------|------|------|------|------|
 |1.|Paper![] https://pin.it/2ZuJylQ.jpg|Plastic![] |  Acrylic![]  |  Cloth![]|
 |2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] 
-![1651928846589](https://user-images.githubusercontent.com/104968649/169667575-99a49c77-0d7f-40c8-8811-54bd7315399b.jpg)
 Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 |4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
 |5.|System|Arduino mega![] |Arduino uno![]|  Arduino nano![] |raspberry pie![]
