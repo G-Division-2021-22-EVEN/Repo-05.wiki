@@ -23,20 +23,14 @@ it should be portable or fixed? | portable |   |   |   |   |   |   |   | 
 should model be automatic or manual? | semiautomatic |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
 what should be the motion of the model? | rotation |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
 what should be the diameter of stem? | 8mm |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  | 1-IDENTIFYING CLIENT'S OBJECTIVE: |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-SI.NO: | OBJECTIVES: |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-1 | The flower model should be simple |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-2 | It should be semiautomatic |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-3 | it should be portable and easy to carry. |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-4 | The colour of the flower should be multicolour |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
-  | PROBLEM DEFINATION VERSION 1.1 |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+    
+  | 1-IDENTIFYING CLIENT'S OBJECTIVE: 
+SI.NO: | OBJECTIVES: 
+1 | The flower model should be simple  
+2 | It should be semiautomatic 
+3 | it should be portable and easy to carry. 
+4 | The colour of the flower should be multicolour  
+  | PROBLEM DEFINATION VERSION 1.1 
   | The electronic flower should be simple,semiautomantic,portable and easy to carry.The colour of the flower should be multicolour |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  
