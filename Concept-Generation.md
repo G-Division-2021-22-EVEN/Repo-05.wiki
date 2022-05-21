@@ -14,6 +14,8 @@
 
 
 ## 4.2 Function tree
+![1653157680711](https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
+
 ![](https://github.com/P-Odd-2022/Repo-4/blob/main/Screenshot_20220124-102404_Drive.png)
 
 
