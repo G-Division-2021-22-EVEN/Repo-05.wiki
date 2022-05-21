@@ -5,7 +5,7 @@ ELECTRONIC FLOWER
 ***
 
 ## PERTINENT INFORMATION GATHERING
-(1).** Reference Link**-
+(1). REFERENCE LINK
 
 1. the explore of design and production of amazing animatronic flowers:https://youtu.be/A3wpNoZmb7Y
 2. Ever Blooming Mechanical Tulip:https://create.arduino.cc/projecthub/jiripraus/ever-blooming-mechanical-tulip-1b0323
@@ -15,7 +15,7 @@ ELECTRONIC FLOWER
 7.Built using simple DC [servos](https://en.wikipedia.org/wiki/Servomechanism).
 
 
-(2).** Abstract**-
+(2). ABSTRACT
 
 
 
@@ -40,13 +40,13 @@ These  are used to sense the ambient light in the room. LDR's are common, easy t
 *Sensor boards-
  It is made up with separate circuit board for the amplifier circuits which are used to condition signals from the the LDR sensors, the Microphone and the output to the buzzer.
 
-*Buzzer-
+Buzzer
 A simple buzzer circuit will be connected so that our bot will also be able to make sounds.
 
-*Microphone-
+Microphone
 An electret microphone will be used to sense sound. For the microphone to work we will need to make use of an amplifier to generate a signal large enough to be recognized by the arduino.
 
-*IR receiver-
+IR receiver
 The IR transmitting remote is used to transmit data to the receiver and works the same as the remotes for the aforementioned devices. It allows the rover to be controlled with an IR remote. The IR receiver used is a TSOP382 which is found in many common appliances/devices such as TV's,DVD players, sound systems, air conditioners etc.
 
 
@@ -64,11 +64,11 @@ The useful life of LED lighting products is defined differently than that of oth
 LEDs are incorporated into bulbs and fixtures for general lighting applications. Small in size, LEDs provide unique design opportunities. Some LED light fixtures may have LEDs built in as a permanent light source. There are also hybrid approaches where a non-traditional “bulb” or replaceable light source format is used and specially designed for a unique fixture. LEDs offer a tremendous opportunity for innovation in lighting form factors and fit a wider breadth of applications than traditional lighting technologies.
 
 
-3. Types of motors-
+3. Types of motors
 
 The most common types of motors used in robotics are the stepper motor, the servo motor, the brushed DC motor, the brushless DC motor, AC Induction Motors, and the AC synchronous motors.
 
-1.STEPPER MOTOR-
+1.STEPPER MOTOR
 
 
 ![stepper-motor](https://user-images.githubusercontent.com/104896293/169025696-adcfb41a-4c29-43b6-9f69-278a719c4d80.jpg)
@@ -77,7 +77,7 @@ The most common types of motors used in robotics are the stepper motor, the serv
 The stepper motor rotor is a permanent magnet, when the current flows through the stator winding, the stator winding to produce a vector magnetic field. The magnetic field drives the rotor to rotate by an angle so that the pair of magnetic fields of the rotor and the magnetic field direction of the stator are consistent. When the stator's vector magnetic field is rotated by an angle, the rotor also rotates with the magnetic field at an angle. Each time an electrical pulse is input, the motor rotates one degree further. The angular displacement it outputs is proportional to the number of pulses input and the speed is proportional to the pulse frequency. Change the order of winding power, the motor will reverse. Therefore, it can control the rotation of the stepping motor by controlling the number of pulses, the frequency and the electrical sequence of each phase winding of the motor.
 
 
-2.SERVO MOTOR-
+2. SERVO MOTOR
 
 
 ![ac-servo-motor](https://user-images.githubusercontent.com/104896293/169027883-7555b451-f567-4db7-8813-072e262796b8.jpg)
@@ -87,7 +87,7 @@ The stepper motor rotor is a permanent magnet, when the current flows through th
 
 In robotics, we use servo motors to actuate movements. They are used in conveyor belts and robotic arms for various applications like packaging etc.It is used to control the angular and linear speed and position. The Pulse Width Modulation (PWM) signal controls the position of the servo motor. The servo motor receives the PWM signal from a microcontroller like the one present in the Arduino board. Servo motors are high-speed motors however they have the drawback of having the high cost and not precisely control the rotation.
 
-3. BRUSHED DC MOTOR-
+3. BRUSHED DC MOTOR
 
 
 ![brush dc motor](https://user-images.githubusercontent.com/104896293/169027946-5bc1343a-6912-4a1b-a654-7ecaa71d6258.jpg)
@@ -97,7 +97,7 @@ The Brushed DC motors use DC power to adjust the voltage and current level to mo
 
 Specifically, the mobile robots use the brushed DC motors and typically use the battery source to power the motor. Robotic cars also us the brushed DC motor in order to move the wheel.
 
-4. BRUSHLESS DC MOTOR-
+4. BRUSHLESS DC MOTOR
 
 ![brushless-dc-motor](https://user-images.githubusercontent.com/104896293/169027978-70666b86-1473-4cfa-97f7-c775f7a2a585.jpg)
 
@@ -108,7 +108,7 @@ Brushless DC motors don’t use carbon brushes. As a result, there is much lesse
 
 AS the brushless DC motors are smaller in size, they make a good choice in Drones and Multicopters. Since they require low maintenance, brushless motors are also used in space robots. The other applications of brushless DC motors are the [humanoid robots].
 
-5.AC INDUCTION MOTOR-
+5.AC INDUCTION MOTOR
 
 ![ac induction motor](https://user-images.githubusercontent.com/104896293/169028027-28ad772e-d9ed-4a07-aa8f-7d49501f2572.jpg)
 
