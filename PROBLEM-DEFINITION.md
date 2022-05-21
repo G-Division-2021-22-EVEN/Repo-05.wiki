@@ -26,7 +26,11 @@ what should be the diameter of stem? | 8mm |   |   |  ✓
 
 OBJECTIVES:
 
-1: The flower model should be simple|
-2: It should be semiautomatic|
-3: it should be portable and easy to carry.|
-4: The colour of the flower should be multicolour|
+1: The flower model should be simple
+
+2: It should be semiautomatic
+
+3: it should be portable and easy to carry.
+
+4: The colour of the flower should be multicolour
+
