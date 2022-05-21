@@ -34,3 +34,6 @@ OBJECTIVES:
 
 4: The colour of the flower should be multicolour
 
+PROBLEM DEFINATION VERSION 1.1
+
+The electronic flower should be simple,semiautomantic,portable and easy to carry.The colour of the flower should be multicolour
