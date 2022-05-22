@@ -28,10 +28,10 @@ Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 |9.|Lights |LED ![]|LCD![]|Fluorescent![] |Incandescent light bulb![]
 ## 4.4 Concepts Genrated
 
-**_Concept 1__
+Concept 1
 ![1653157680711](https://user-images.githubusercontent.com/104968649/169664932-473ac4f2-8679-42b3-8e6b-2f3548fb467c.jpg)
 
-***Concept 2
+Concept 2
 ![IMG-20220520-WA0051](https://user-images.githubusercontent.com/104968649/169687893-f70c8c25-0d06-45a7-b786-037160856181.jpg)
 
 Concept 3
