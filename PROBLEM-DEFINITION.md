@@ -37,7 +37,7 @@ what should be the diameter of stem? | 8mm |   |   |  ✓
 
 
 
-OBJECTIVES:
+**OBJECTIVES:**
 
 1: The flower model should be simple
 
