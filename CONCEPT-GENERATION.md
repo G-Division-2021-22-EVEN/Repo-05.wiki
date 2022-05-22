@@ -34,3 +34,6 @@ Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 ***Concept 2
 ![IMG-20220520-WA0051](https://user-images.githubusercontent.com/104968649/169687893-f70c8c25-0d06-45a7-b786-037160856181.jpg)
 
+Concept 3
+![ec07385b-2f9e-42da-bbe0-e20e321af207](https://user-images.githubusercontent.com/104972173/169695145-1b1ad6eb-db8b-4fff-b79d-2c4cc1d9e4d5.jpg)
+
