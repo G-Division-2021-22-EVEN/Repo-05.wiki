@@ -2,7 +2,7 @@
 
 **Concept 1**
 
-![1653157680711](https://user-images.githubusercontent.com/104968649/169664932-473ac4f2-8679-42b3-8e6b-2f3548fb467c.jpg =250*250)
+![1653157680711](https://user-images.githubusercontent.com/104968649/169664932-473ac4f2-8679-42b3-8e6b-2f3548fb467c.jpg)
 
 **Concept 2**
 
