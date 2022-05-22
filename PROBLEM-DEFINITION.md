@@ -103,6 +103,8 @@ FUNCTIONS:
 
 3: The music should start while blooming
 
+4: The flower should bloom and come back to normal in 5-6 seconds.
+
 
 
 PROBLEM DEFINITION VERSION 1.3
