@@ -1,32 +1,4 @@
 # Concept generation 
-## 4.1 Establishing Functions
-|User perspective functions | Designer perspective functions |
-|---------------------|------------------------------|
-
-| |* Display Thank you |
-
-
-## 4.2 Function tree
-(https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
-
-
-## 4.3 Morphological Chart
-|SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
-|-----|-------------|------|------|------|------|
-|1.|Paper![]|
-![1653166650084](https://user-images.githubusercontent.com/104968649/169668796-b069e2ff-5406-496e-84d9-775e4f84ccdf.jpg)
- https://pin.it/2ZuJylQ.jpg Plastic![] |  Acrylic![] 
-![1653166650109](https://user-images.githubusercontent.com/104968649/169668857-c36b5dcf-2f4c-470f-88e4-f3ee29fad9d5.jpg)
- |  Cloth![]|
-|2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] 
-Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
-|4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
-|5.|System|Arduino mega![] |Arduino uno![]|  Arduino nano![] |raspberry pie![]
-|6.|Sensor |IR sensor![]| Touch sensor![]| Ultrasonic sensor![] |electro Optical sensor![]
-|7.|materials to build|cardboard![]|aluminium![]|glass![]|polycarbonate![]|Caluminium![]||polycarbonate![]
-|8.|battery |Lithium ion battery![]|nickel-cadmium] battery![] acid battery![]|battery![]
-|9.|Lights |LED ![]|LCD![]|Fluorescent![] |Incandescent light bulb![]
-## 4.4 Concepts Genrated
 
 Concept 1
 ![1653157680711](https://user-images.githubusercontent.com/104968649/169664932-473ac4f2-8679-42b3-8e6b-2f3548fb467c.jpg)
