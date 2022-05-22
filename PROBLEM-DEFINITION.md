@@ -110,3 +110,10 @@ FUNCTIONS:
 PROBLEM DEFINITION VERSION 1.3
 
 Design of electronic flower should be simple,semiautomatic,portable and easy to carry. The colour of the flower should be multicolour.the weight of model should be around 500-800 grams.The budget is rs 2000.The warranty is for 3-4 years.The flower needed are 3-4 each consist of 6 petals.The duration to complete this project is 3 months.The size of petals is 4-5 inches,size and diameter is of 6-6 inches ,8mm and size of leaf is 2-3 inches.While the flower  is blooming it should display lightening effect and music.
+
+
+
+
+PROBLEM DEFINATION VERSION 1.3
+
+Design of electronic flower should be simple,semiautomatic,portable and easy to carry. The colour of the flower should be multicolour.The weight of model should be around 500-800 grams.The budget is approximately around 2000 rupees.The warranty is for 3-4 years.The number of flowers needed are 3-4, each  consisting of 6 petals. The flower should be able to bloom and come back to its original position in 5-6 seconds.The duration to complete this project is 3 months.The size of petals is 4-5 inches,size and diameter is of 6-8 inches and size of the leaf is 2-3 inches.While the flower is blooming it should display lightening effect and music.
