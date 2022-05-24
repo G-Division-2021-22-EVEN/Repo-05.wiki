@@ -13,9 +13,8 @@ Total |   | -26  | 0  |  -16 |   -10
 
 ## 5.2 Subsystem List
 
- Subsystem List
-"	
-SL. No.	Subsystem
-1	blooming unit
-2	motion unit
-3	addressing unit
+SL NO | Subsystem
+----|-------|---
+1 | Blooming unit
+2 | Motion unit
+3 | Addressing unit
