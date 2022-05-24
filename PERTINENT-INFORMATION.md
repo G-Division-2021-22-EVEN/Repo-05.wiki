@@ -17,7 +17,7 @@ ELECTRONIC FLOWER
 
 5. https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFpYT1V4aUp3MERoNGFWTGpIWHd4SFhxSHZXQXxBQ3Jtc0trcWZwRWdobm91MnpaODcxWlo2Mm44bE1fdHI1b2lneC1yRG5NVTdpa1VpdmtYWEdCNFl4MEwtRE56SVNJckJ5cUwwZzlxZEN5LUNaWm14VGswcjdFVGpFbkNxUmNBREx0eTZUTElEaXZJejhrek10dw&q=https%3A%2F%2Fwww.keithnewsteadautomata.com%2F&v=qG7qTXxF7x8
 
-5.  https://rb.gy/dobiny
+5.  https://urlzs.com/GFcFL
 
 6. Built using simple DC [servos](https://en.wikipedia.org/wiki/Servomechanism).
 
