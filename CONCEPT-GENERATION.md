@@ -29,7 +29,7 @@
 |-----|-------------|------|------|------|------|
 |1.|Paper![]|
 
- https://pin.it/2ZuJylQ.jpg Plastic![] |  Acrylic![] 
+ (https://pin.it/2ZuJylQ.jpg) Plastic![] |  Acrylic![] 
 
  |  Cloth![]|
 |2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] 
