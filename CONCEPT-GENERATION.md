@@ -39,12 +39,10 @@
 ## 4.3 Morphological Chart
 |SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|-------------|------|------|------|------|
-|1.|Petals | Paper<br>![image](https://user-images.githubusercontent.com/104968649/170092356-57f9eed2-6855-4f7f-8099-e422e42763f7.png)|
-|Plastic<br>![image](https://user-images.githubusercontent.com/104968649/170094973-e05c9a95-79a8-4bf2-8e5a-909b00f36e9d.png)|
-Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]
-|2.||3.|Rotation|Actuator![])|] 
-Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
-|4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
+|1.|Petals | Paper<br>![image](https://user-images.githubusercontent.com/104968649/170092356-57f9eed2-6855-4f7f-8099-e422e42763f7.png)|Plastic<br>![image](https://user-images.githubusercontent.com/104968649/170094973-e05c9a95-79a8-4bf2-8e5a-909b00f36e9d.png)|Acrylic<br>![image](https://user-images.githubusercontent.com/104968649/170096893-7b7a484d-25d2-46f7-90d0-f6fc2f0fe7d7.png)| Cloth <br>![image](https://user-images.githubusercontent.com/104968649/170097251-d2d474d6-b63f-4390-a1c8-08e1b3dc3133.png)|
+|2.|Stem| Paper<br>![image](https://user-images.githubusercontent.com/104968649/170092356-57f9eed2-6855-4f7f-8099-e422e42763f7.png)|Plastic<br>![image](https://user-images.githubusercontent.com/104968649/170094973-e05c9a95-79a8-4bf2-8e5a-909b00f36e9d.png)|Acrylic<br>![image](https://user-images.githubusercontent.com/104968649/170096893-7b7a484d-25d2-46f7-90d0-f6fc2f0fe7d7.png)| Cloth <br>![image](https://user-images.githubusercontent.com/104968649/170097251-d2d474d6-b63f-4390-a1c8-08e1b3dc3133.png)|
+|3.|Leaves| Paper<br>![image](https://user-images.githubusercontent.com/104968649/170092356-57f9eed2-6855-4f7f-8099-e422e42763f7.png)|Plastic<br>![image](https://user-images.githubusercontent.com/104968649/170097849-da8f09d4-8cc0-4a44-8a16-3c79050cf260.png)|Acrylic<br>![image](https://user-images.githubusercontent.com/104968649/170096893-7b7a484d-25d2-46f7-90d0-f6fc2f0fe7d7.png)| Cloth <br>![image](https://user-images.githubusercontent.com/104968649/170097251-d2d474d6-b63f-4390-a1c8-08e1b3dc3133.png)|
+|4.|Music Play |Stereo <br>![image](https://user-images.githubusercontent.com/104968649/170098045-5779c49c-1362-45e7-97aa-d6763a038c87.png)|Speakers<br>![image](https://user-images.githubusercontent.com/104968649/170098416-7c1656b9-328a-4b38-9938-6e3507b8f254.png)| Buzzer <br>![image](https://user-images.githubusercontent.com/104968649/170098714-5182e3f2-a0fe-4f2c-b19a-f8d831860e13.png)|Sponge balls
 |5.|System|Arduino mega![] |Arduino uno![]|  Arduino nano![] |raspberry pie![]
 |6.|Sensor |IR sensor![]| Touch sensor![]| Ultrasonic sensor![] |electro Optical sensor![]
 |7.|materials to build|cardboard![]|aluminium![]|glass![]|polycarbonate![]|Caluminium![]||polycarbonate![]
