@@ -5,6 +5,15 @@ ELECTRONIC FLOWER
 ***
 
 ## 3.1 PERTINENT INFORMATION GATHERING
+
+![image](https://user-images.githubusercontent.com/104889271/170089091-a2273572-f81c-4f2b-a2a4-69338817de0e.png)
+
+
+
+
+
+
+
 (1). REFERENCE LINK
 
 1. the explore of design and production of amazing animatronic flowers:https://youtu.be/A3wpNoZmb7Y
