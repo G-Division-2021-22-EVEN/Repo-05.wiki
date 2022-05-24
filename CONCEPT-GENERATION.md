@@ -8,7 +8,15 @@
 ## 4.1 Establishing Functions
 |User perspective functions | Designer perspective functions |
 |---------------------|------------------------------|
-
+|* Start button       |* Start button                |
+|* Display time       |* Alert the player            |
+|* Launch the ball    |* Launch the ball             |
+|* Display total score|* Blink the light             |
+|* Display winner     |* Collect balls|
+|                     |* Display initial score zero  |
+|                     |* Add and display Score subsequently|
+|                     |* End the time                |
+|                     |* Display Thank you           |
 
 
 
