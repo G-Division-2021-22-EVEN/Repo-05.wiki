@@ -10,9 +10,9 @@
 |---------------------|------------------------------|
 |* Start button       |* Start button                |
 |* Display time       |* audible music         |
-|* blooming of flower    |*              |
+|* blooming of flower    |* use of sensor            |
 |* play music         |* Blink the light             |
-|* Display lightning effect    |* |
+|* Display lightning effect    |* movement of stem |
 |* portable                    |*   |
 |                     |* |
 |                     |*               |
