@@ -25,3 +25,35 @@ SL. No. | Subsystem
 2 | motion unit
 3 | addressing unit
 
+## 5.4 INTERACTION BETWEEN SUBSYSTEMS
+
+
+
+Subsystem 1 | Subsystem 2 | Subsystem 3
+--|--|--
+Spatial | plus | -
+Data | - | plus
+Material | - | -
+
+
+Subsystem 2 | Subsystem 1 | Subsystem 3
+--|--|--
+Spatial | plus | -
+Data | - | plus
+Material | - | - 
+
+
+Subsystem 3 | Subsystem 1 | Subsystem 2
+--|--|--
+Spatial | - | -
+Data | plus | plus
+Material | - | - 
+
+
+Subsystem 3 | Subsystem 1 | Subsystem 2
+--|--|--
+Spatial | - | -
+Data | plus | plus
+Material | - | -
+
+
