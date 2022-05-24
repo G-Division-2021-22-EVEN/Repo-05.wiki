@@ -19,8 +19,10 @@ SL NO| Subsystem
 2 | Motion unit 
 3 | Addressing unit 
 
-## 5.2 Interaction between different subsystems
-![pasted image 0](https://user-images.githubusercontent.com/104972173/170097143-d088ed36-6705-441f-b262-5b63a18bda8c.png)
+## 5.2 Function Clustering
+
+![image](https://user-images.githubusercontent.com/104896293/170095898-1596d3d5-3073-4d60-9b64-b601108c64bd.png)
+
 
 ## 5.3 Subsystem List
 
