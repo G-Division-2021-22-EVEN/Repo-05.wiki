@@ -26,7 +26,7 @@ ELECTRONIC FLOWER
 
 
 
-![FLOWER](https://user-images.githubusercontent.com/104896293/169012779-0232c9a6-7d3a-49c7-876c-b7faad7cd953.jpg)
+         ![FLOWER](https://user-images.githubusercontent.com/104896293/169012779-0232c9a6-7d3a-49c7-876c-b7faad7cd953.jpg)
 
 
 
@@ -39,7 +39,7 @@ As a smart home service robot, the flower robot has various intelligent function
 ![image](https://user-images.githubusercontent.com/104889271/169020203-b0b9a740-edb2-441f-a6cc-82f2c603c65e.png)
 
 
-*LDR's(Light dependent resistor) or photoresistors-
+1.1 LDR's(Light dependent resistor) or photoresistors-
 
 These  are used to sense the ambient light in the room. LDR's are common, easy to acquire components. Their effectiveness is dependent on the amount of lighting in a room. So for this project we will make use of a potentiometer and a Wheatstone bridge to ensure that we get the right sensitivity and stability in the sensor.
 
