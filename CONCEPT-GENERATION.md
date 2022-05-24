@@ -25,6 +25,17 @@
 
 
 
+
+
+
+
+## 4.3 Function Clustering
+
+![image](https://user-images.githubusercontent.com/104896293/170095898-1596d3d5-3073-4d60-9b64-b601108c64bd.png)
+
+
+
+
 ## 4.3 Morphological Chart
 |SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|-------------|------|------|------|------|
