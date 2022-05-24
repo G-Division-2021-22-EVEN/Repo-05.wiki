@@ -20,6 +20,7 @@ SL NO| Subsystem
 3 | Addressing unit 
 
 ## 5.3 Interaction between different subsystems
+![pasted image 0](https://user-images.githubusercontent.com/104972173/170097143-d088ed36-6705-441f-b262-5b63a18bda8c.png)
 
 
 
