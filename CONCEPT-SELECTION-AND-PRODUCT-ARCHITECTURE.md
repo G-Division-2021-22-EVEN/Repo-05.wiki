@@ -31,29 +31,29 @@ SL. No. | Subsystem
 
 Subsystem 1 | Subsystem 2 | Subsystem 3
 --|--|--
-Spatial | plus | -
-Data | - | plus
+Spatial | + | -
+Data | - | +
 Material | - | -
 
 
 Subsystem 2 | Subsystem 1 | Subsystem 3
 --|--|--
-Spatial | plus | -
-Data | - | plus
+Spatial | + | -
+Data | - | +
 Material | - | - 
 
 
 Subsystem 3 | Subsystem 1 | Subsystem 2
 --|--|--
 Spatial | - | -
-Data | plus | plus
+Data | + | +
 Material | - | - 
 
 
 Subsystem 3 | Subsystem 1 | Subsystem 2
 --|--|--
 Spatial | - | -
-Data | plus | plus
+Data | + | +
 Material | - | -
 
 
