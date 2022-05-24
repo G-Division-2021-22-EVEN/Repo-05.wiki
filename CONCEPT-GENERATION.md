@@ -23,6 +23,7 @@
 ## 4.2 Function tree
 
 
+![image](https://user-images.githubusercontent.com/104896293/170092828-aeec58a5-9952-40b4-b9bc-df96e3054c9f.png)
 
 
 
