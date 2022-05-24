@@ -9,7 +9,7 @@
 |User perspective functions | Designer perspective functions |
 |---------------------|------------------------------|
 |* Start button       |* Start button                |
-|* Display time       |*            |
+|* Display time       |* audible music         |
 |* blooming of flower    |*              |
 |* play music         |* Blink the light             |
 |* Display lightning effect    |* |
