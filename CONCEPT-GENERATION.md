@@ -76,3 +76,20 @@ Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 ![81673cfb-6e88-4222-a037-c0d22a8705c5](https://user-images.githubusercontent.com/104972173/169695791-136c5021-f5f3-4af5-a6cb-93304477c040.jpg)
 
 
+
+
+**Pugh chart for the 4 alternative designs **
+
+Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+Safety | 7 | - | Datum  | - |  +
+Ease of use | 8 |  | Datum |  |  
+Portability | 8 | - | Datum  | - |  
+Use of standard parts | 9 | - | Datum  | - | + 
+Cost | 10 | - | Datum  | + |  -
+Score(+) |   |   |   |   |  
+Score (-) |   |   |   |   |  
+Total |   |   |   |   |  
+
+
+
+
