@@ -31,9 +31,9 @@ SL. No. | Subsystem
 
 Subsystem 1 | Subsystem 2 | Subsystem 3
 --|--|--
-Spatial | + | -
-Data | - | +
-Material | - | -
+Spatial interaction  | + | -
+Data interaction  | - | +
+Material interaction | - | -
 
 
 Subsystem 2 | Subsystem 1 | Subsystem 3
