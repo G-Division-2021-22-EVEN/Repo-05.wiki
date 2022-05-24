@@ -38,22 +38,22 @@ Material | - | -
 
 Subsystem 2 | Subsystem 1 | Subsystem 3
 --|--|--
-Spatial | + | -
-Data | - | +
-Material | - | - 
+Spatial interaction | + | -
+Data interaction  | - | +
+Material interaction | - | - 
 
 
 Subsystem 3 | Subsystem 1 | Subsystem 2
 --|--|--
-Spatial | - | -
-Data | + | +
-Material | - | - 
+Spatial interaction  | - | -
+Data interaction  | + | +
+Material interaction  | - | - 
 
 
 Subsystem 3 | Subsystem 1 | Subsystem 2
 --|--|--
-Spatial | - | -
-Data | + | +
-Material | - | -
+Spatial interaction  | - | -
+Data interaction  | + | +
+Material interaction  | - | -
 
 
