@@ -10,3 +10,12 @@ Cost | 10 | - | Datum  | + |  -
 Score(+) |   | +8  |  0 | +18  |  +16
 Score (-) |  |  -34 |  0 |  -24 |  -26
 Total |   | -26  | 0  |  -16 |   -10
+
+## 5.2 Subsystem List
+
+ Subsystem List
+"	
+SL. No.	Subsystem
+1	blooming unit
+2	motion unit
+3	addressing unit
