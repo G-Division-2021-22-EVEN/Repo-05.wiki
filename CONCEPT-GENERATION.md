@@ -27,7 +27,7 @@
 ## 4.3 Morphological Chart
 |SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|-------------|------|------|------|------|
-|1.|Paper![]
+|1.|Petals[]
 |2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] 
 Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 |4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
