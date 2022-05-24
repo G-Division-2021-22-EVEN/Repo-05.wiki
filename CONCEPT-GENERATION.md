@@ -57,7 +57,7 @@ Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 
 
 
-# Concept generation 
+##4.4  Concept generation 
 
 **Concept 1**
 
@@ -78,7 +78,7 @@ Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 
 
 
-## 4.4 Pugh chart for the 4 alternative designs 
+## 4.5 Pugh chart for the 4 alternative designs 
  
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 ----|-------|--------|---------|------|---
