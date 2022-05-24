@@ -21,17 +21,15 @@
 
 
 ## 4.2 Function tree
-
-
-![image](https://user-images.githubusercontent.com/104896293/170092828-aeec58a5-9952-40b4-b9bc-df96e3054c9f.png)
-
+(https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
 
 
 ## 4.3 Morphological Chart
 |SL.no|Sub-functions|Mean-1|Mean-2|Mean-3|Mean-4|
 |-----|-------------|------|------|------|------|
-|1.|Petals | Paper<br>(https://user-images.githubusercontent.com/104968649/170090251-449e7922-11c9-4e13-b222-586b90f2e4bd.jpg)|
-|2.|Leaves |Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]|3.|Rotation|Actuator![])|] 
+|1.|Petals | Paper<br>![image](https://user-images.githubusercontent.com/104968649/170092356-57f9eed2-6855-4f7f-8099-e422e42763f7.png)|Leaves <br>![image](https://user-images.githubusercontent.com/104968649/170092700-8b141939-2e0b-4170-a8a5-bd9c3fca0213.png)
+|Paper![]| Plastic!|[]|  Acrylic![]| Cloth![]|]
+|2.||3.|Rotation|Actuator![])|] 
 Dc motor![]|]Steppar motor![](|] Servo motor ![]|]
 |4.|Music Play |Stereo ![]| Speakers![]| Buzzer![]|Sponge balls![]
 |5.|System|Arduino mega![] |Arduino uno![]|  Arduino nano![] |raspberry pie![]
