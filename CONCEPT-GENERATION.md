@@ -21,7 +21,8 @@
 
 
 ## 4.2 Function tree
-(https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
+![image](https://user-images.githubusercontent.com/104896293/170093858-b72be2d8-de6c-4bf7-84f4-6f2e07a7d437.png)
+
 
 
 ## 4.3 Morphological Chart
