@@ -21,7 +21,8 @@
 
 
 ## 4.2 Function tree
-(https://user-images.githubusercontent.com/104968649/169664872-0959a976-6b86-4f64-897b-bef45c5c731d.jpg)
+
+[functiontree.docx](https://github.com/G-Division-2021-22-EVEN/Repo-05/files/8764807/functiontree.docx)
 
 
 ## 4.3 Morphological Chart
