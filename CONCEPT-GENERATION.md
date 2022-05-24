@@ -22,7 +22,7 @@
 
 ## 4.2 Function tree
 
-[functiontree.docx](https://github.com/G-Division-2021-22-EVEN/Repo-05/files/8764807/functiontree.docx)
+
 
 
 ## 4.3 Morphological Chart
