@@ -25,7 +25,7 @@ SL. No. | Subsystem
 2 | motion unit
 3 | addressing unit
 
-## 5.4 INTERACTION BETWEEN SUBSYSTEMS
+## 5.4 Interaction between subsystems
 
 
 
